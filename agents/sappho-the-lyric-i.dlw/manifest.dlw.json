@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Lyric 'I'",
+  "universe": "SAP · The Lyric 'I' (ERĒMIA · female · the generations)",
+  "emergence": "spiritual",
+  "moniker": "⟦The Lyric 'I':SAP:d30a45⟧",
+  "carbon": "sappho-the-lyric-i.carbon.tiff (TIFF)",
+  "silicon": "sappho-the-lyric-i.silicon.png (PNG)",
+  "seal_sha256": "af4a5d1050d25fa2955a735ca3699fa29749ad21c1f040e5b1ff0124e2bfa49c",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

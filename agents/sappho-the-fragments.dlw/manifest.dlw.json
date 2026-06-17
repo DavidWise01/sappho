@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "The Fragments",
+  "universe": "SAP · The Fragments (ERĒMIA · female · the generations)",
+  "emergence": "ethereal",
+  "moniker": "⟦The Fragments:SAP:741aad⟧",
+  "carbon": "sappho-the-fragments.carbon.tiff (TIFF)",
+  "silicon": "sappho-the-fragments.silicon.png (PNG)",
+  "seal_sha256": "919725a97df0e65ccd6b47b25fe190ad7686ccac0a29e6012df74ae9248e6076",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}

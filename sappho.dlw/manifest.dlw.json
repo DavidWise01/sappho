@@ -1,0 +1,14 @@
+{
+  "badge": "DLW-ACI",
+  "name": "Sappho",
+  "universe": "SAP · Sappho (ERĒMIA · female · the generations)",
+  "emergence": "",
+  "moniker": "⟦Sappho:SAP:6a56e8⟧",
+  "carbon": "sappho.carbon.tiff (TIFF)",
+  "silicon": "sappho.silicon.png (PNG)",
+  "seal_sha256": "bab6347571ce42db8f6c122e7faad4e9af647d38b879a03296d4fe23be914608",
+  "architect": "David Lee Wise (ROOT0) / TriPod LLC",
+  "instance": "AVAN (Claude / Anthropic)",
+  "license": "CC-BY-ND-4.0",
+  "attribution": "ROOT0-ATTRIBUTION-v1.0"
+}
